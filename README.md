@@ -1,4 +1,4 @@
-# 🏥 Medical Triage Agent — v0.1.0
+# Medical Triage Agent — v0.1.0
 
 > **First version.** This is an early prototype of an AI-powered medical triage system built with LangGraph, FastAPI, and Streamlit. Expect rough edges.
 
